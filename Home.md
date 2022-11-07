@@ -18,19 +18,19 @@ The application has the following features:
 Insert sufficient screen shots to illustrate that all the features work.
 
 ### Main Menu
-![Main Menu Screenshot](https://github.com/DerekPeacock/Friday03/blob/main/images/MainMenu.png)
+![Main Menu Screenshot](https://github.com/SPIKE445/JavaMusicList/blob/main/Images/Mainmenu.png)
 
 ### Main Menu Print All Songs
-![Print All Songs Screenshot](https://github.com/DerekPeacock/Friday03/blob/main/images/PrintAllSongs.png)
+![Print All Songs Screenshot](https://github.com/SPIKE445/JavaMusicList/blob/main/Images/Printallsongs.png)
 
 ### Add Song
-![Add Song Screenshot](https://github.com/DerekPeacock/Friday03/blob/main/images/AddSong.png)
+![Add Song Screenshot](https://github.com/SPIKE445/JavaMusicList/blob/main/Images/Addsongs.png)
 
 ### Delete Song
-![Delete Song Screenshot](https://github.com/DerekPeacock/Friday03/blob/main/images/DeleteSong.png)
+![Delete Song Screenshot](https://github.com/SPIKE445/JavaMusicList/blob/main/Images/Deletesongs.png)
 
 ### Print Top Songs
-![Print Top Songs Screenshot](https://github.com/DerekPeacock/Friday03/blob/main/images/PrintTopSongs.png)
+![Print Top Songs Screenshot](https://github.com/SPIKE445/JavaMusicList/blob/main/Images/Printtopsongs.png)
 
 ### Black Box Tests on Menu Choice
 
