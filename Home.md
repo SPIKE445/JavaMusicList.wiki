@@ -74,6 +74,6 @@ The student should add five limitations or useful extensions that could be added
 2. Improvement 2 that I could have done is make the arraylist look cleaner while it prints the lists of songs. 
 3. Improvement 3 that I could have added is group the artists name and its songs as multiple songs could be added they should also be viewed together if 
    searched.
-4. Improvement 4 add GUI if possible and make it look cleaner.
-5. Improvement 5 that I could have added is grouping the 
+4. limitation 4 add GUI if possible and make it look cleaner.
+5. Improvement 5 would be to represent the music list in an descending order specifically based on their playcount.
 
