@@ -1,19 +1,18 @@
-# CW1 Assessment: Testing by Student Name
+# CW1 Assessment: Testing by Keegan De souza
 
 ## Introduction
-This wiki page can be copied and used as a template for the testing evidence required for the first CO452 Assessment 2022.
-Please make sure it has your name at the top, and alter any of the content below.
-Please remember if you do not show evidence of testing in this page then you will not get marks for any code that has not been tested.
+This wiki page has been created to introduce my new basic console application via the help of java in visual studio code.
 
 ## Song List App
-This is a basic console application that will emulate the main features of a music streaming service such as Spotify or Apple Music. The basic application is able to store a list of song objects. Each song object can store the artist’s name, the song title and the current number of times the song has been played.  
+This basic console application has been created to imitate popular streaming services such as Spotify, tidal and amazon music. Where this song list application can store multiple unique songs in the form of Song title, artist name and their streamed play count.
   
 ## Main Features
 The application has the following features:
-1. Add a new song to the list of songs
-2. Remove a new song from the list of songs
-3. Print a list of all the songs stored
-4. Print a list of songs over a given number of plays
+1.The user can add multiple new unique songs to the list. 
+2.The user can remove the new unique songs from the lists. 
+3.The user can print all the lists of songs stored in the console application.
+4.The user can print a list of the unique songs based on the number of plays that the user has entered.
+5.The user can quite the console application once the quite code has been executed.
 
 ## Testing
 Insert sufficient screen shots to illustrate that all the features work.
@@ -52,28 +51,29 @@ a value that is not a valid integer.
 ### Black Box Tests on Add Song
 | Test  | Data  | Expected Result | Actual Result | Comment |
 |-------|-------|-----------------|---------------|---------|
-| Add Song | title="Title"<br/>artist="Artist"<br/>plays=99999 | Song added |  |  |
+| Add Song | title="Title"<br/>artist="Artist"<br/>plays=99999 | Song added |Song added  |OK  |
 
 ### Black Box Tests on Remove Song
 | Test  | Data  | Expected Result | Actual Result | Comment |
 |-------|-------|-----------------|---------------|---------|
-| Remove Song | id = 3 | Song 3 removed |  |  |
-| Remove Song | id = 33 | Error Message |  |  |
+| Remove Song | id = 3 | Song 3 removed |Song 3 removed  |OK  |
+| Remove Song | id = 33 | Error Message |Error Message  |OK  |
 
 ### Black Box Tests on Print Songs
 | Test  | Data  | Expected Result | Actual Result | Comment |
 |-------|-------|-----------------|---------------|---------|
 | Print All | choice=3 | 10 Songs Printed |   |   |
-| Print Top Songs | plays = 1,000,000 | 2 Songs Printed |   |   |
-| Print Top Songs | plays = 0 | 10 Songs Printed |   |   |
-| Print Top Songs | plays = 1,000,000,000 | 0 Songs Printed |   |   |
+| Print Top Songs | plays = 1,000,000 | 2 Songs Printed |2 Songs Printed   |OK   |
+| Print Top Songs | plays = 0 | 10 Songs Printed |10 Songs Printed   |OK   |
+| Print Top Songs | plays = 1,000,000,000 | 0 Songs Printed |0 Songs Printed   |Error message popups|
 
 ## Evaluation
 The student should add five limitations or useful extensions that could be added to the application
 
-1. Improvement, Extension or limitation
-2. Improvement, Extension or limitation
-3. Improvement, Extension or limitation
-4. Improvement, Extension or limitation
-5. Improvement, Extension or limitation
+1. Improvements 1 that I could have tried is to add numbers next to the song lists making it easier to id songs based on the number.
+2. Improvement 2 that I could have done is make the arraylist look cleaner while it prints the lists of songs. 
+3. Improvement 3 that I could have added is group the artists name and its songs as multiple songs could be added they should also be viewed together if 
+   searched.
+4. Improvement 4 add GUI if possible and make it look cleaner.
+5. Improvement 5 that I could have added is grouping the 
 
